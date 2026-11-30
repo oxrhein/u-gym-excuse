@@ -1,8 +1,8 @@
 # The Funniest Gym Excuse
 
-[![make.fun](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c)
-[![make.fun entries](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/entries.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c)
-[![make.fun prize](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/prize.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![make.fun · u-ronigrv-the-funniest-gym-excuse-59c7324c](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![rank](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/oxrhein/u-gym-excuse/rank.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![reward](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/oxrhein/u-gym-excuse/reward.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
 
 One-line entry for the make.fun bounty [The Funniest Gym Excuse](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c).
 
